@@ -1,0 +1,5 @@
+# Additional dependencies for the Video-R1 baseline, on top of the repo-root
+# requirements.txt. flash-attn must be installed after torch (it builds
+# against the installed torch).
+nltk==3.9.3
+flash-attn==2.8.3

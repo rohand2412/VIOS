@@ -1,0 +1,19 @@
+# Exact versions from our published runs. Install PyTorch and vLLM first as
+# described in the README; vLLM is built from source and is not listed here.
+# On aarch64, build decord from source first (README step 3).
+torch==2.10.0
+torchvision==0.25.0
+transformers==5.3.0
+trl==0.29.0
+deepspeed==0.18.6
+accelerate==1.13.0
+datasets==4.6.1
+numpy==2.2.6
+Pillow==12.1.1
+requests==2.32.5
+packaging==25.0
+rouge-score==0.1.2
+decord==0.6.0
+
+# Logging / FLOPs accounting
+wandb==0.25.0

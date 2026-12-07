@@ -1,0 +1,29 @@
+# Benchmark data (cloned from HF / built locally — see README)
+/benchmarks/
+/benchmark-media/
+
+# Run outputs
+/eval-runs/
+/checkpoints/
+/logs/
+wandb/
+/outputs/
+baselines/Video-R1/checkpoints/
+baselines/Video-R1/logs/
+
+# Link to the training data, created by baselines/Video-R1/train_video_r1.slurm
+baselines/Video-R1/Video-R1-data
+
+# Local model checkpoints
+/models/
+
+# Source builds cloned during setup (see README)
+/vllm/
+/decord/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
